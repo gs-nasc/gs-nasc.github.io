@@ -1,176 +1,101 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="shortcut icon" href="assets/image/favicon.ico" type="image/x-icon">
-    <title>Gabriel Nascimento - Portfolio</title>
-</head>
-<body>
-    <div class="viewport"></div>
-    <div class="cursor">
-        <div class="cursor-small">
-            <svg class="arrow" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="size-6">
-                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
-            </svg>    
-            <svg class="cross" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="size-6">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
-            </svg>
-        </div>
-        <div class="cursor-big"></div>
-    </div>
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gabriel Nascimento, sites e sistemas</title><meta name="description" content="Dois produtos no ar e quatro sites para testar no computador ou no celular."><meta name="theme-color" content="#020202">
+<link rel="icon" href="favicon.ico"><link rel="preload" href="fontes/Evafiya.woff2" as="font" type="font/woff2" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..700&display=swap">
+<style>@font-face{font-family:Evafiya;src:url(fontes/Evafiya.woff2) format("woff2");font-display:block}
+*{box-sizing:border-box;margin:0}html{-webkit-text-size-adjust:100%}.ic{width:1.3em;height:1.3em;fill:currentColor;flex:none}img{display:block;width:100%;height:100%;object-fit:cover}button,input,select{font:inherit;color:inherit}button{cursor:pointer}ul,ol,dl{padding:0;list-style:none}a{color:inherit}
+:focus-visible{outline:3px solid var(--foco);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
-    <div class="loading">
-        <span class="title">Gabriel Nascimento</span>
-        <span class="website">portfolio</span>
-    </div>
-    <div class="page">
-        <div class="container">
-            <div class="corners">
-                <div class="bl"></div>
-                <div class="br"></div>
-                <div class="tr"></div>
-                <div class="tl"></div>
-            </div>
-            <header>
-                <div class="info">
-                    <div class="name">Gabriel Nascimento</div>
-                    <div class="occupation">Designer & Developer</div>
-                </div>
-                <!-- <ul>
-                    <li class="hoverable">Contact</li>
-                </ul> -->
-            </header>
-            <div class="projects">
-                <ul>
-                    <li class="label">
-                        <span class="title">June</span>
-                        <span class="year">2025</span>
-                    </li>
-                    <li class="project hoverable">
-                        <a href="https://gs-nasc.github.io/seraphsai" target="_blank" rel="noopener noreferrer">
-                            <div class="project-placeholder">
-                                <img src="assets/image/projects/seraphs_ai.png" alt="Dane-se project">
-                            </div>
-                            <div class="placeholder">
-                                <span class="title">Seraph's AI</span>
-                                <div class="chips">
-                                    <div class="chip">
-                                        <span>ai</span>
-                                        <span>challenge</span>
-                                        <span>prototype</span>
-                                        <span>development</span>
-                                        <span>personal</span>
-                                        <span style="color: yellow;border-color: yellow;">brazil</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="label">
-                        <span class="title">September</span>
-                        <span class="year">2024</span>
-                    </li>
-                    <li class="project hoverable">
-                        <a href="https://gs-nasc.github.io/oficina-indie" target="_blank" rel="noopener noreferrer">
-                            <div class="project-placeholder">
-                                <img src="assets/image/projects/oficina_indie.png" alt="Dane-se project">
-                            </div>
-                            <div class="placeholder">
-                                <span class="title">Oficina Indie</span>
-                                <div class="chips">
-                                    <div class="chip">
-                                        <span>website</span>
-                                        <span>re-design</span>
-                                        <span>prototype</span>
-                                        <span>development</span>
-                                        <span>personal</span>
-                                        <span style="color: yellow;border-color: yellow;">brazil</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="project hoverable">
-                        <a href="https://gs-nasc.github.io/hudy/" target="_blank" rel="noopener noreferrer">
-                            <div class="project-placeholder">
-                                <img src="assets/image/projects/hudy.png" alt="Dane-se project">
-                            </div>
-                            <div class="placeholder">
-                                <span class="title">Hudy</span>
-                                <div class="chips">
-                                    <div class="chip">
-                                        <span>website</span>
-                                        <span>Web design</span>
-                                        <span>prototype</span>
-                                        <span>development</span>
-                                        <span>personal</span>
-                                        <span style="border-color: red;">korea</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="label">
-                        <span class="title">May</span>
-                        <span class="year">2024</span>
-                    </li>
-                    <li class="project hoverable">
-                        <a href="https://gs-nasc.github.io/hudy/danese" target="_blank" rel="noopener noreferrer">
-                            <div class="project-placeholder">
-                                <img src="assets/image/projects/danese.png" alt="Dane-se project">
-                            </div>
-                            <div class="placeholder">
-                                <span class="title">Dane-se</span>
-                                <div class="chips">
-                                    <div class="chip">
-                                        <span>website</span>
-                                        <span>re-design</span>
-                                        <span>prototype</span>
-                                        <span>development</span>
-                                        <span>personal</span>
-                                        <span style="color: yellow;border-color: yellow;">brazil</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="label" id="carousel-end">
-                        <span class="title">&nbsp;</span>
-                        <span class="year">End.</span>
-                    </li>
-                </ul>
-            </div>
-        </div>
-        
-        <div class="social">
-            <ul>
-                <!-- <li class="hoverable">
-                    <a href="https://github.com/gs-nasc" target="_blank">Experiments ↗</a>
-                </li> -->
-                <li class="hoverable">
-                    <a href="https://www.awwwards.com/szhate/" target="_blank">
-                        Awwwards ↗
-                    </a>
-                </li>
-                <li class="hoverable">
-                    <a href="https://github.com/gs-nasc" target="_blank">Github ↗</a>
-                </li>
-                <li class="hoverable">
-                    <a href="https://instagram.com/hate.sz" target="_blank">Instagram ↗</a>
-                </li>
-            </ul>
-        </div>
-    </div>
-    
+:root{--foco:#fff;--cor:#ff5a1f;--m:clamp(1.1rem,3.4vw,3.5rem)}html{background:#020202}body{font:500 1.05rem/1.55 Montserrat,sans-serif;color:#f1f1f1;overflow-x:clip}
+h1,h2,h3,.ev{font-family:Evafiya,Georgia,serif;font-weight:400;line-height:.95}
+#mapa{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+.bt{display:inline-flex;align-items:center;min-height:52px;padding:0 1.5rem;border:1px solid #f1f1f1;background:#f1f1f1;color:#020202;font-weight:650;text-decoration:none;transition:background .25s,color .25s,border-color .25s}.bt.o{background:#020202b0;color:#f1f1f1;border-color:#ffffff70}.bt:hover{background:var(--cor);border-color:var(--cor);color:#020202}.acoes{display:flex;flex-wrap:wrap;gap:.7rem}
+.q{position:absolute;width:18px;height:18px;border:solid #ffffff90;border-width:0;pointer-events:none}.q:nth-of-type(1){left:0;top:0;border-width:2px 0 0 2px}.q:nth-of-type(2){right:0;top:0;border-width:2px 2px 0 0}.q:nth-of-type(3){left:0;bottom:0;border-width:0 0 2px 2px}.q:nth-of-type(4){right:0;bottom:0;border-width:0 2px 2px 0}
+.abre{min-height:100svh;padding:var(--m);display:flex;flex-direction:column;justify-content:space-between;gap:2rem;overflow:clip}
+.abre h1{font-size:min(20.5vw,37svh);line-height:.84;margin-inline:-.03em;cursor:default}.abre h1>span{display:block;white-space:nowrap;will-change:transform}.abre h1>span+span{text-align:right}.abre h1 i{display:inline-block;font-style:normal;transition:color .5s,transform .5s cubic-bezier(.2,.8,.2,1)}.abre h1 i:hover{color:var(--cor);transform:translateY(-.07em);transition-duration:.08s}
+.vem .abre h1 b{display:inline-block;font-weight:400;animation:sobe 1.1s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(.25s + var(--n)*45ms)}@keyframes sobe{from{transform:translateY(.9em) rotate(9deg);opacity:0}}
+.pe{display:flex;justify-content:space-between;align-items:end;gap:1.5rem 3rem;flex-wrap:wrap}.pe p{font-size:clamp(1.15rem,1.7vw,1.6rem);line-height:1.35;max-width:22em}
+#projetos{position:relative}.palco{position:sticky;top:0;height:100svh;overflow:clip;perspective:1500px}.moldura{position:absolute;inset:1.4rem;background:#02020299;border:1px solid #ffffff14}
+.trilho{position:absolute;inset:0;display:flex;align-items:center;gap:5vw;width:max-content;padding:0 calc(50vw - var(--w)/2);--w:min(66vw,calc((100svh - 17rem)*1.6));will-change:transform;transform-style:preserve-3d}
+.marco{font-size:clamp(2.4rem,4.6vw,4.6rem);text-align:right;flex:none}.marco span{display:block;color:#ffffffa0;font-size:.5em;margin-bottom:.3em;line-height:1.1}
+.proj{width:var(--w);flex:none;--cor:var(--c)}.tela{display:block;width:100%;aspect-ratio:1.6;padding:0;border:0;background:#0b0b0b;position:relative;overflow:hidden;will-change:transform;box-shadow:0 0 0 1px #ffffff1f,0 30px 90px -20px color-mix(in srgb,var(--c) 55%,transparent)}.tela img{object-position:50% 0;transition:transform 1s cubic-bezier(.2,.8,.2,1)}.tela:hover img{transform:scale(1.045)}
+.leg{display:grid;grid-template-columns:auto minmax(0,25em) auto;gap:1rem 2.2rem;align-items:center;justify-content:space-between;margin-top:1.5rem}.leg h3{font-size:clamp(2.6rem,5.2vw,5rem)}.leg p{font-size:1rem;line-height:1.45}
+@media(max-width:1150px){.leg{grid-template-columns:1fr auto;gap:.5rem 1.5rem}.leg p{grid-column:1/-1;order:3;max-width:34em}.trilho{--w:min(74vw,calc((100svh - 18rem)*1.6))}}
+.acha{padding:clamp(6rem,13vw,12rem) var(--m);background:linear-gradient(#02020200,#020202b8 12rem,#020202b8 calc(100% - 12rem),#02020200)}.acha h2{font-size:clamp(2.6rem,6.4vw,6.6rem);max-width:12em;margin-bottom:3rem}.acha button{width:100%;border:0;border-top:1px solid #ffffff2e;background:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left;padding:1.1rem 0;min-height:64px;transition:padding .35s cubic-bezier(.2,.8,.2,1),color .2s}.acha li:last-child button{border-bottom:1px solid #ffffff2e}.acha .ev{font-size:clamp(1.75rem,3.9vw,3.9rem);line-height:1.05}.acha button span+span{color:#ffffffb8;white-space:nowrap}.acha button:hover,.acha button:focus-visible{color:var(--c);padding-inline:1.4rem}
+#previa{position:fixed;left:0;top:0;width:min(27vw,400px);aspect-ratio:1.6;pointer-events:none;z-index:5;opacity:0;transition:opacity .2s;overflow:hidden;box-shadow:0 30px 80px #000}#previa.on{opacity:1}#previa img{object-position:50% 0}
+.fala{min-height:100svh;padding:var(--m);display:flex;flex-direction:column;justify-content:space-between;gap:4rem}.fala h2{font-size:min(17vw,30svh);line-height:.88;margin-top:8svh}.fala .acoes{margin-top:2.4rem}.fala .bt{min-height:62px;font-size:1.15rem}.fala small{font-size:.9rem;max-width:62em;color:#ffffffc4}
+#cur{position:fixed;left:0;top:0;z-index:9;pointer-events:none;width:0;height:0;display:none}#cur i{position:absolute;width:34px;height:34px;margin:-17px;border:1px solid #fff;border-radius:50%;background:#02020270;display:grid;place-items:center;transition:width .25s,height .25s,margin .25s,background .25s,border-color .25s}#cur svg{width:15px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s,stroke .2s;transform:rotate(45deg)}#cur .seta{display:none}#cur.perto i{width:54px;height:54px;margin:-27px;background:none;border-color:var(--cor)}#cur.perto svg{opacity:0}#cur.sobre i{width:84px;height:84px;margin:-42px;background:var(--cor);border-color:var(--cor)}#cur.sobre svg{opacity:1;stroke:#020202;transform:none;width:26px}#cur.sobre .mais{display:none}#cur.sobre .seta{display:block}
+.cur #cur{display:block}.cur body,.cur body :not(dialog,dialog *){cursor:none}
+dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0c0c0c;color:#fff}dialog[open]{display:grid;grid-template-rows:auto 1fr;animation:abre .45s cubic-bezier(.16,1,.3,1)}@keyframes abre{from{clip-path:inset(48% 0)}to{clip-path:inset(0)}}.barra{display:flex;align-items:center;gap:.5rem;padding:.6rem 1rem}.barra strong{margin-right:auto;font:400 1.8rem/1 Evafiya,serif}.barra button,.barra a{border:1px solid #ffffff50;background:none;color:#fff;min-height:46px;padding:0 1.1rem;font-weight:600;text-decoration:none;display:flex;align-items:center}.barra button:hover,.barra a:hover{background:#ffffff26}.barra [aria-pressed=true]{background:#fff!important;color:#020202}#area{position:relative;overflow:hidden}#area iframe{position:absolute;left:50%;top:50%;border:0;background:#fff;transform-origin:0 0}
+@media(max-width:800px),(prefers-reduced-motion:reduce){.palco{position:static;height:auto;overflow:visible;perspective:none}.moldura{display:none}.trilho{position:static;display:grid;width:auto;padding:0 var(--m);gap:4.5rem;transform:none!important;grid-template-columns:minmax(0,1fr)}.proj{width:100%;max-width:70rem;margin:auto}.tela{transform:none!important}.marco{text-align:left;font-size:3.4rem;margin-top:2rem}}
+@media(max-width:800px){.abre h1{font-size:min(20.8vw,24svh);margin-block:auto}.pe p{font-size:1.2rem}.tela{aspect-ratio:.86}.leg{grid-template-columns:minmax(0,1fr);gap:.8rem;margin-top:1.1rem}.leg h3{font-size:3.6rem}.leg p{font-size:1.05rem;order:0}.leg .bt{justify-self:start;margin-top:.4rem}.acha button{padding:.8rem 0}.acha button span+span{font-size:.92rem}.fala h2{font-size:21vw}.barra{flex-wrap:wrap;padding:.5rem}.barra strong{width:100%}.barra button,.barra a{padding:0 .9rem}.barra .modo{display:none}#fecha{margin-left:auto}}
+</style></head><body>
+<canvas id="mapa" aria-hidden="true"></canvas>
+<main><header class="abre" data-c="#ff5a1f"><p>Designer e desenvolvedor</p><h1 aria-label="Gabriel Nascimento"><span aria-hidden="true">Gabriel</span><span aria-hidden="true">Nascimento</span></h1><div class="pe"><p>Sites e sistemas que dão vontade de mexer. Teste cada um aqui mesmo.</p><div class="acoes"><a class="bt" href="#projetos">Ver projetos</a><a class="bt o" href="#contato">Falar comigo</a></div></div></header>
+<section id="projetos" aria-label="Projetos"><div class="palco"><div class="moldura"><i class="q"></i><i class="q"></i><i class="q"></i><i class="q"></i></div><div class="trilho"><article class="proj" data-c="#2fc38b" style="--c:#2fc38b"><a class="tela" href="https://usepino.app" target="_blank" rel="noopener" aria-label="Abrir usepino.app"><picture><source media="(max-width:800px)" srcset="capas/pino-cel.jpg"><img src="capas/pino.jpg" alt=""></picture></a><div class="leg"><h3>Pino</h3><p>Junta os pedidos do restaurante em uma tela: iFood, 99Food, balcão, telefone e mesas.</p><a class="bt" href="https://usepino.app" target="_blank" rel="noopener">Abrir usepino.app</a></div></article><article class="proj" data-c="#ff6a3d" style="--c:#ff6a3d"><a class="tela" href="https://glifu.app" target="_blank" rel="noopener" aria-label="Abrir glifu.app"><picture><source media="(max-width:800px)" srcset="capas/glifu-cel.jpg"><img src="capas/glifu.jpg" alt=""></picture></a><div class="leg"><h3>Glifu</h3><p>Uma casa para ler mangá em português, com painel para os grupos de tradução. Em beta aberto.</p><a class="bt" href="https://glifu.app" target="_blank" rel="noopener">Abrir glifu.app</a></div></article><h2 class="marco"><span>Marcas reais, sem vínculo</span>Estudos</h2><article class="proj" data-c="#f0444a" style="--c:#f0444a"><button class="tela" data-ver="basilicata" aria-label="Testar Basilicata"><picture><source media="(max-width:800px)" srcset="capas/basilicata-cel.jpg"><img src="capas/basilicata.jpg" alt=""></picture></button><div class="leg"><h3>Basilicata</h3><p>Padaria italiana no Bixiga. Monte o pedido de pães e veja o que está aberto agora.</p><button class="bt" data-ver="basilicata">Testar aqui</button></div></article><article class="proj" data-c="#4cc0f5" style="--c:#4cc0f5"><button class="tela" data-ver="acquazero" aria-label="Testar Acquazero"><picture><source media="(max-width:800px)" srcset="capas/acquazero-cel.jpg"><img src="capas/acquazero.jpg" alt=""></picture></button><div class="leg"><h3>Acquazero</h3><p>Limpeza de carros a seco. Limpe o carro com o dedo e some os serviços.</p><button class="bt" data-ver="acquazero">Testar aqui</button></div></article><article class="proj" data-c="#7ea6ff" style="--c:#7ea6ff"><button class="tela" data-ver="petcare" aria-label="Testar Pet Care"><picture><source media="(max-width:800px)" srcset="capas/petcare-cel.jpg"><img src="capas/petcare.jpg" alt=""></picture></button><div class="leg"><h3>Pet Care</h3><p>Hospital veterinário 24 horas. Cachorro ou gato: a escolha muda a página inteira.</p><button class="bt" data-ver="petcare">Testar aqui</button></div></article><article class="proj" data-c="#3f86ff" style="--c:#3f86ff"><button class="tela" data-ver="confirp" aria-label="Testar Confirp"><picture><source media="(max-width:800px)" srcset="capas/confirp-cel.jpg"><img src="capas/confirp.jpg" alt=""></picture></button><div class="leg"><h3>Confirp</h3><p>Contabilidade em São Paulo. Escolha o mês da troca e peça a proposta em uma frase.</p><button class="bt" data-ver="confirp">Testar aqui</button></div></article></div></div></section>
+<section class="acha" data-c="#ff5a1f"><h2>O que seu cliente precisa fazer no site?</h2><ul id="acha"></ul></section></main>
+<footer class="fala" id="contato" data-c="#ff5a1f"><div><h2>Vamos fazer o seu?</h2><div class="acoes" id="contatos"></div></div><small>Basilicata, Acquazero, Pet Care e Confirp são estudos independentes, sem vínculo com as empresas, donas de seus logos e marcas. Fotos dos sites: Unsplash.</small></footer>
+<div id="previa" aria-hidden="true"><img alt=""></div>
+<div id="cur" aria-hidden="true"><i><svg class="mais" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" transform="rotate(45 12 12)"/></svg><svg class="seta" viewBox="0 0 24 24"><path d="M5 19L19 5M8 5h11v11"/></svg></i></div>
+<dialog id="ver" aria-label="Testar o site"><div class="barra"><strong id="vn"></strong><button class="modo" data-m="pc">Computador</button><button class="modo" data-m="cel">Celular</button><a id="va" target="_blank" rel="noopener">Nova aba</a><button id="fecha">Fechar</button></div><div id="area"></div></dialog>
+<script>
+// Seus contatos. WhatsApp só com números: 55 + DDD + número.
+const EU={whatsapp:'5511936184493',github:'gs-nasc',email:'',instagram:''};
+const S={"basilicata": ["Basilicata", "estudos/basilicata/index.html", "#f0444a"], "acquazero": ["Acquazero", "estudos/acquazero/index.html", "#4cc0f5"], "petcare": ["Pet Care", "estudos/petcare/index.html", "#7ea6ff"], "confirp": ["Confirp", "estudos/confirp/index.html", "#3f86ff"]};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],R=document.documentElement,V=$('#ver'),area=$('#area');
+const calmo=matchMedia('(prefers-reduced-motion:reduce)'),pilha=matchMedia('(max-width:800px),(prefers-reduced-motion:reduce)'),fino=matchMedia('(hover:hover) and (pointer:fine)');
+let n=0;$$('.abre h1>span').forEach(l=>l.innerHTML=[...l.textContent].map(c=>`<b style="--n:${n++};font-weight:400"><i>${c}</i></b>`).join(''));R.classList.add('vem');
+[[EU.whatsapp,'https://wa.me/'+EU.whatsapp+'?text='+encodeURIComponent('Olá! Vi seu portfólio e quero um site.'),'WhatsApp '+EU.whatsapp.replace(/^55(\d\d)(\d{5})(\d{4})$/,'($1) $2-$3')],[EU.github,'https://github.com/'+EU.github,'GitHub'],[EU.email,'mailto:'+EU.email,EU.email],[EU.instagram,'https://www.instagram.com/'+EU.instagram,'Instagram']].filter(x=>x[0]).forEach(([,h,t],i)=>{const a=document.createElement('a');a.className='bt'+(i?' o':'');a.href=h;a.textContent=t;a.target='_blank';a.rel='noopener';$('#contatos').append(a)});
+$('#acha').innerHTML=[['Montar um pedido','basilicata'],['Ver se está aberto agora','basilicata'],['Somar preços de serviços','acquazero'],['Achar a unidade mais perto','petcare'],['Marcar uma consulta','petcare'],['Pedir uma proposta','confirp']].map(([t,k])=>`<li><button data-ver="${k}" style="--c:${S[k][2]}"><span class="ev">${t}</span><span>${S[k][0]}</span></button></li>`).join('');
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r70/three.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/dat-gui/0.5.1/dat.gui.min.js"></script>
-    <script src="assets/js/script.js"></script>
-    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r70/three.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/dat-gui/0.7.6/dat.gui.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.18.0/TweenMax.min.js"></script> -->
-</body>
-</html>
+// Visualizador
+let modo='pc',volta;
+function mede(){const f=area.firstChild;if(!f)return;const W=area.clientWidth,H=area.clientHeight,pq=innerWidth<=800;let w,h,e;if(pq){w=W;h=H;e=1}else if(modo==='cel'){w=390;h=844;e=Math.min(1,(H-24)/h)}else{e=Math.min(1,W/1280);w=W/e;h=H/e}f.style.cssText=`width:${w}px;height:${h}px;transform:scale(${e}) translate(-50%,-50%);border-radius:${modo==='cel'&&!pq?'28px':0}`;$$('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===modo))}
+function abre(k){modo='pc';volta=document.activeElement;const f=document.createElement('iframe');f.src=S[k][1];f.title=S[k][0];area.replaceChildren(f);$('#vn').textContent=S[k][0];$('#va').href=S[k][1];V.showModal();document.body.style.overflow='hidden';mede()}
+V.onclose=()=>{if(V.open)return;area.replaceChildren();document.body.style.overflow='';volta?.focus({preventScroll:true});liga()};$('#fecha').onclick=()=>V.close();$$('[data-m]').forEach(b=>b.onclick=()=>{modo=b.dataset.m;mede()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ver]');if(b)abre(b.dataset.ver)});
+
+// Terreno
+const cv=$('#mapa'),gl=cv.getContext('webgl2',{antialias:false,powerPreference:'low-power'});let U={};
+if(gl){const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o},P=gl.createProgram();
+gl.attachShader(P,sh(gl.VERTEX_SHADER,`#version 300 es
+void main(){vec2 p=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);gl_Position=vec4(p,0,1);}`));
+gl.attachShader(P,sh(gl.FRAGMENT_SHADER,`#version 300 es
+precision highp float;uniform vec2 r,m,k;uniform float t,s,f,o;uniform vec3 c;out vec4 q;
+vec3 pm(vec3 x){return mod((x*34.+1.)*x,289.);}
+float sn(vec2 v){const vec4 C=vec4(.211324865,.366025404,-.577350269,.024390244);vec2 i=floor(v+dot(v,C.yy)),x0=v-i+dot(i,C.xx),i1=x0.x>x0.y?vec2(1,0):vec2(0,1);vec4 x=x0.xyxy+C.xxzz;x.xy-=i1;i=mod(i,289.);vec3 p=pm(pm(i.y+vec3(0,i1.y,1))+i.x+vec3(0,i1.x,1)),a=max(.5-vec3(dot(x0,x0),dot(x.xy,x.xy),dot(x.zw,x.zw)),0.);a*=a;a*=a;vec3 g=2.*fract(p*C.www)-1.,h=abs(g)-.5,b=g-floor(g+.5);a*=1.79284291-.85373472*(b*b+h*h);return 130.*dot(a,vec3(b.x*x0.x+h.x*x0.y,b.yz*x.xz+h.yz*x.yw));}
+void main(){vec2 p=(gl_FragCoord.xy-.5*r)/min(r.x,r.y);vec2 w=p+vec2(0,-s);
+float d=length(p-m),g=exp(-d*d*7.)*f,e=length(p-k),a=exp(-pow((e-o*1.7)*6.,2.))*(1.-o);
+float z=sn(w*.8+t)*.55+sn(w*1.7-t*1.4)*.24+g*.95+a*.42;
+float h=z*8.,l=1.-smoothstep(.0,1.5,abs(fract(h-.5)-.5)/fwidth(h));
+float u=h/4.,l2=1.-smoothstep(.4,2.,abs(fract(u-.5)-.5)/fwidth(u));
+float calor=clamp(smoothstep(.25,1.35,z)*.55+g*.75+a*.9,0.,1.);
+vec3 cor=mix(vec3(.15),c,calor);cor=mix(cor,vec3(1.,.96,.9),smoothstep(.82,1.,calor)*.55);
+q=vec4(vec3(.008)+cor*max(l*.8,l2)+c*calor*calor*.13,1);}`));
+gl.linkProgram(P);if(gl.getProgramParameter(P,gl.LINK_STATUS)){gl.useProgram(P);gl.bindVertexArray(gl.createVertexArray());'r m k t s f o c'.split(' ').forEach(x=>U[x]=gl.getUniformLocation(P,x))}else U=null}else U=null;
+
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255),pal=$('.palco'),tri=$('.trilho'),sec=$('#projetos'),pro=$$('.proj'),mar=$$('.trilho>*'),lin=$$('.abre h1>span'),pre=$('#previa'),cur=$('#cur');
+let W,H,larg=0,cen=[],mx=.7,my=.35,px=mx,py=my,cx=0,cy=0,forca=.8,alvo=.8,on=1,ox=0,oy=0,cor=hex('#ff5a1f'),corA=cor,tx=0,vel=0,T=3,ult=0,raf=0,prev=0,yA=0;
+function tam(){W=innerWidth;H=innerHeight;const d=Math.min(devicePixelRatio||1,1.5);cv.width=cv.clientWidth*d;cv.height=cv.clientHeight*d;if(U)gl.viewport(0,0,cv.width,cv.height);
+if(pilha.matches){sec.style.height='';tri.style.transform=''}else{larg=tri.offsetWidth-W;sec.style.height=larg+H+'px';cen=mar.map(e=>e.offsetLeft+e.offsetWidth/2)}mede();if(calmo.matches)quadro(0)}
+function tinta(){let c='#ff5a1f';for(const e of $$('[data-c]')){const b=e.getBoundingClientRect();if(b.top<H*.55&&b.bottom>H*.45){const x=b.left+b.width/2;if(!e.matches('.proj')||pilha.matches||Math.abs(x-W/2)<W*.36){c=e.dataset.c}}}corA=hex(c);if(c!==tinta.u){tinta.u=c;R.style.setProperty('--cor',c)}}
+const mist=(a,b,k)=>a+(b-a)*k,tela=(x,y)=>{const n=Math.min(W,H);return[(x-W/2)/n,(H/2-y)/n]};
+function quadro(a){raf=0;const dt=Math.min(50,a-ult||16)/16.7;ult=a;const k=1-Math.pow(.88,dt),y=scrollY;
+if(!calmo.matches)T+=.0011*dt;px=mist(px,mx,k);py=mist(py,my,k);forca=mist(forca,alvo,k*.6);on=Math.min(1,on+.014*dt);
+if(y!==yA&&a-prev>120&&R.classList.contains('cur')){yA=y;prev=a;aponta(document.elementFromPoint(...mouse))}
+tinta();cor=cor.map((v,i)=>mist(v,corA[i],calmo.matches?1:k*.6));
+if(y<H&&!calmo.matches){const q=y/H*W*.32;lin[0].style.transform=`translateX(${-q}px)`;lin[1].style.transform=`translateX(${q}px)`}
+if(!pilha.matches){const al=Math.max(0,Math.min(larg,y-sec.offsetTop)),an=tx;tx=Math.abs(al-tx)<.2?al:mist(tx,al,1-Math.pow(.84,dt));vel=mist(vel,tx-an,.2);tri.style.transform=`translateX(${-tx}px)`;mar.forEach((e,i)=>{const p=Math.max(-1.2,Math.min(1.2,(cen[i]-tx-W/2)/W)),t=e.firstElementChild;if(e.matches('.proj'))t.style.transform=`perspective(1300px) rotateY(${p*-34}deg) translateZ(${-Math.abs(p)*180}px) skewX(${Math.max(-7,Math.min(7,vel*-.11))}deg)`})}
+if(fino.matches){cx=mist(cx,mouse[0],1-Math.pow(.68,dt));cy=mist(cy,mouse[1],1-Math.pow(.68,dt));cur.style.transform=`translate(${cx}px,${cy}px)`;pre.style.transform=`translate(${Math.max(W*.46,Math.min(W*.6,cx+70))}px,${cy-120}px) rotate(${Math.max(-9,Math.min(9,(mouse[0]-cx)*.12))}deg)`}
+if(U){const m=tela(px*W,py*H),o=tela(ox,oy);gl.uniform2f(U.r,cv.width,cv.height);gl.uniform2f(U.m,...m);gl.uniform2f(U.k,...o);gl.uniform1f(U.t,T*.12);gl.uniform1f(U.s,y/H*.22);gl.uniform1f(U.f,forca);gl.uniform1f(U.o,on);gl.uniform3f(U.c,...cor);gl.drawArrays(gl.TRIANGLES,0,3)}
+if(!calmo.matches)liga()}
+function liga(){if(!raf&&!document.hidden&&!V.open)raf=requestAnimationFrame(quadro)}
+function aponta(e){const b=e?.closest?.('a,button');cur.classList.toggle('sobre',!!b?.matches('.tela'));cur.classList.toggle('perto',!!b)}
+let mouse=[innerWidth*.7,innerHeight*.35];
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&fino.matches){mouse=[e.clientX,e.clientY];if(!R.classList.contains('cur')){[cx,cy]=mouse;R.classList.add('cur')}aponta(e.target)}mx=e.clientX/W;my=e.clientY/H;alvo=1;liga()},{passive:true});
+addEventListener('pointerdown',e=>{if(V.open||calmo.matches)return;ox=e.clientX;oy=e.clientY;on=0;mx=ox/W;my=oy/H},{passive:true});
+$('#acha').addEventListener('pointerover',e=>{const b=e.target.closest('[data-ver]');if(b&&e.pointerType==='mouse'){pre.firstChild.src=`capas/${b.dataset.ver}.jpg`;pre.classList.add('on')}});$('#acha').addEventListener('pointerleave',()=>pre.classList.remove('on'));
+document.addEventListener('focusin',e=>{const p=e.target.closest('.proj');if(p&&!pilha.matches&&e.target.matches(':focus-visible'))scrollTo({top:sec.offsetTop+p.offsetLeft+p.offsetWidth/2-W/2,behavior:'smooth'})});
+document.addEventListener('visibilitychange',liga);addEventListener('scroll',liga,{passive:true});addEventListener('resize',tam);pilha.addEventListener('change',tam);addEventListener('load',tam);document.fonts?.ready.then(tam);tam();liga();
+</script></body></html>
